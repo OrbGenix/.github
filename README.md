@@ -34,8 +34,18 @@ We focus on delivering exceptional service, ensuring each application meets the 
 
 ---
 
-## 📬 Let’s Connect
+## 📬 Let's Connect
 
-📩 **Free Discovery Call:** Reach out to discuss how we can bring your vision to life.
-🌐 **Portfolio:** \[[Conpmay Website](https://orbgenix.com/)]
+Have a project in mind? Let's discuss how **OrbGenix** can bring your ideas to life.
+
+- 🌐 **Website:** [orbgenix.com](https://orbgenix.com)
+- 📧 **Email:** [hello@orbgenix.com](mailto:hello@orbgenix.com)
+- 💬 **WhatsApp:** [+880 1560-046809](https://wa.me/8801560046809)
+- 📅 **Book a Call:** [Schedule a 15-minute call](https://cal.com/orbgenix)
+
+**Office Hours:** Sunday – Thursday, 9 AM – 6 PM (UTC+6)
+
+**Office:** House 40, Road 5 Block G, Banani, Dhaka- 1213
+
+*We typically respond within one business day.*
 
