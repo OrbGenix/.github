@@ -1,4 +1,5 @@
-# OrbGenix – Turning Bold Ideas Into Digital Realities 🚀
+<img width="2400" height="459" alt="orbgenix-logo-gradient-dark" src="https://github.com/user-attachments/assets/68c9d771-321d-4495-9505-c6a9966debd3" />
+
 
 At **𝗢𝗿𝗯𝗴𝗲𝗻𝗶𝘅**, software isn’t just built; solutions are crafted to elevate businesses. From websites and mobile apps to ERP systems, MVPs, and SaaS platforms, **𝗢𝗿𝗯𝗴𝗲𝗻𝗶𝘅** brings ideas to life with precision and care.
 
