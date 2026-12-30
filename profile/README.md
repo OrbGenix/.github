@@ -40,7 +40,6 @@ Our work spans **custom software development, mobile apps, SaaS/MVP builds, UI/U
 | [AI Automation](https://orbgenix.com/services/ai-automation) | Multi-model workflows, revenue-leakage detection, document processing, support automation |
 | [AI Agent Development](https://orbgenix.com/services/ai-agent-development) | Autonomous agents that plan, act, and self-correct with guardrails and human approvals |
 | [AI Chatbot Development](https://orbgenix.com/services/ai-chatbot-development) | LLM-native chatbots with RAG, citations, WhatsApp/Slack channels and human handoff |
-| Staff Augmentation | Senior engineers who plug into your team and ship |
 
 ---
 
